@@ -1,0 +1,26 @@
+[
+  {
+    "data": {
+      "id": "sample_0001",
+      "original_sentence": "He go to school yesterday.",
+      "source": "llm_output",
+      "language": "en"
+    }
+  },
+  {
+    "data": {
+      "id": "sample_0002",
+      "original_sentence": "She don't like apples.",
+      "source": "llm_output",
+      "language": "en"
+    }
+  },
+  {
+    "data": {
+      "id": "sample_0003",
+      "original_sentence": "This are my friends.",
+      "source": "llm_output",
+      "language": "en"
+    }
+  }
+]

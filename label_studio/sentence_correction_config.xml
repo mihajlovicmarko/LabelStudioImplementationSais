@@ -1,0 +1,11 @@
+﻿<View>
+  <Header value="Correct the sentence" />
+  <Text name="source_text" value="$original_sentence" />
+  <TextArea
+    name="corrected_text"
+    toName="source_text"
+    placeholder="Write the corrected sentence here"
+    rows="4"
+    maxSubmissions="1"
+  />
+</View>
